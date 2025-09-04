@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet" href="./css/miestilo.css">
+    <script src="./js/frizza.js" defer></script>
+</head>
+<body>
+    <header>
+        <div id="tibio">FORMULARIOS</div>
+        <ul>
+            <li><a href="index.html">Principal</a></li>
+            <li><a href="cesar.html">Cesar ASCII</a></li>
+            <li><a href="infor.html">Información</a></li>
+            <li><a href="otros.html">Otros</a></li>
+        </ul>
+    </header>
+    <label for="colorcito">Elija un color</label>
+    <input type="color" id="colorcito">
+    <div id="paraformu">
+        <form method="get">
+            <label for="nombre">Nombre</label><br>
+            <input type="text" id="nombre" name="nombre"><br>
+            <label for="apellido">Apellido</label><br>
+            <input type="text" id="apellido" name="apellido"><br>
+            <label for="fnac">Fecha de Nacimiento</label><br>
+            <input type="date" id="fnac" name="fnac"><br>
+            <label for="sexo">Sexo</label><br>
+            <input type="radio" id="masc" name="sexo" value="masculino">
+            <input type="radio" id="feme" name="sexo" value="femenino"><br>
+            <label for="celular">Celular</label><br>
+            <select id="prefijo">
+                <option value="GBA">11</option>
+                <option value="Catamarca">3833</option>
+                <option value="Cordoba">351</option>
+                <option value="Corrientes">3783</option>
+                <option value="Chaco">3722</option>
+                <option value="Chubut">2965</option>
+                <option value="Formosa">3717</option>
+            </select>
+            <input type="number" id="celular" name="celular">
+            <br>
+            <input type="button" value="Calcular" id="enviar">
+
+        </form>
+    </div>
+
+</body>
+</html>

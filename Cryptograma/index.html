@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Hash</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css.css">
+    <script src="crypto-js.min.js" defer></script>
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="">Validaciones</a></li>
+                <li><a href="">Cesar ASCII</a></li>
+                <li><a href="">Encriptados</a></li>
+                <li><a href="">Informacion</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container-main">
+        <h2>Obtener hash de un archivo</h2>
+        <input type="file" id="fileInput">
+        <div style="margin-bottom: 10px;"></div>
+        <button id="RIPEMD160Button">RIPEMD160</button>
+        <button id="md5Button">MD5</button>
+        <button id="sha256Button">SHA256</button>
+        <button id="sha512Button">SHA512</button>
+        <p id="RIPEMD160Res"></p>
+        <p id="md5Res"></p>
+        <p id="sha256Res"></p>
+        <p id="sha512Res"></p>
+    </main>
+</body>
+</html>
